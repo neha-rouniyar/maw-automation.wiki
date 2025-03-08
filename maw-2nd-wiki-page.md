@@ -1,0 +1,1 @@
+This is maw wiki second page and i am learning github wiki's.
